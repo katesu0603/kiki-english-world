@@ -1,5 +1,5 @@
 {
- "voice": "en-US-EmmaMultilingualNeural",
+ "voice": "en-US-EmmaNeural",
  "rate": "+0%",
  "count": 664,
  "clips": {
@@ -7,7 +7,7 @@
    "pair": {
     "file": "pair/walk.mp3",
     "text": "walk. walked.",
-    "bytes": 11664,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -25,7 +25,7 @@
    "sent": {
     "file": "sent/walk.mp3",
     "text": "Yesterday I walked to school with Mia.",
-    "bytes": 14976,
+    "bytes": 13680,
     "ok": true
    }
   },
@@ -33,7 +33,7 @@
    "pair": {
     "file": "pair/watch.mp3",
     "text": "watch. watched.",
-    "bytes": 11376,
+    "bytes": 12528,
     "ok": true
    },
    "inf": {
@@ -51,7 +51,7 @@
    "sent": {
     "file": "sent/watch.mp3",
     "text": "We watched a movie last night.",
-    "bytes": 12240,
+    "bytes": 12816,
     "ok": true
    }
   },
@@ -77,7 +77,7 @@
    "sent": {
     "file": "sent/jump.mp3",
     "text": "Last Wednesday a frog jumped into our pond.",
-    "bytes": 17712,
+    "bytes": 16272,
     "ok": true
    }
   },
@@ -103,7 +103,7 @@
    "sent": {
     "file": "sent/talk.mp3",
     "text": "I talked to my teacher after school yesterday.",
-    "bytes": 17568,
+    "bytes": 16704,
     "ok": true
    }
   },
@@ -111,13 +111,13 @@
    "pair": {
     "file": "pair/cook.mp3",
     "text": "cook. cooked.",
-    "bytes": 9216,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/cook.mp3",
     "text": "cook",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -129,7 +129,7 @@
    "sent": {
     "file": "sent/cook.mp3",
     "text": "Last Sunday Dad cooked lunch for us.",
-    "bytes": 15408,
+    "bytes": 14688,
     "ok": true
    }
   },
@@ -137,7 +137,7 @@
    "pair": {
     "file": "pair/clean.mp3",
     "text": "clean. cleaned.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -155,7 +155,7 @@
    "sent": {
     "file": "sent/clean.mp3",
     "text": "We cleaned our classroom yesterday afternoon.",
-    "bytes": 17424,
+    "bytes": 16560,
     "ok": true
    }
   },
@@ -163,7 +163,7 @@
    "pair": {
     "file": "pair/help.mp3",
     "text": "help. helped.",
-    "bytes": 10368,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -175,13 +175,13 @@
    "pt": {
     "file": "pt/help.mp3",
     "text": "helped",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/help.mp3",
     "text": "Two days ago I helped my sister with her homework.",
-    "bytes": 19008,
+    "bytes": 17424,
     "ok": true
    }
   },
@@ -207,7 +207,7 @@
    "sent": {
     "file": "sent/look.mp3",
     "text": "We looked at the stars last night.",
-    "bytes": 13680,
+    "bytes": 13104,
     "ok": true
    }
   },
@@ -215,7 +215,7 @@
    "pair": {
     "file": "pair/open.mp3",
     "text": "open. opened.",
-    "bytes": 11232,
+    "bytes": 11664,
     "ok": true
    },
    "inf": {
@@ -233,7 +233,7 @@
    "sent": {
     "file": "sent/open.mp3",
     "text": "This morning I opened a letter from my cousin.",
-    "bytes": 17136,
+    "bytes": 16272,
     "ok": true
    }
   },
@@ -259,7 +259,7 @@
    "sent": {
     "file": "sent/want.mp3",
     "text": "Yesterday Ben wanted a second bowl of soup.",
-    "bytes": 18144,
+    "bytes": 16560,
     "ok": true
    }
   },
@@ -267,7 +267,7 @@
    "pair": {
     "file": "pair/ask.mp3",
     "text": "ask. asked.",
-    "bytes": 11520,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -285,7 +285,7 @@
    "sent": {
     "file": "sent/ask.mp3",
     "text": "I asked a question in science class last Friday.",
-    "bytes": 19872,
+    "bytes": 17856,
     "ok": true
    }
   },
@@ -293,7 +293,7 @@
    "pair": {
     "file": "pair/call.mp3",
     "text": "call. called.",
-    "bytes": 10512,
+    "bytes": 10656,
     "ok": true
    },
    "inf": {
@@ -311,7 +311,7 @@
    "sent": {
     "file": "sent/call.mp3",
     "text": "Mom called Grandma an hour ago.",
-    "bytes": 13824,
+    "bytes": 12816,
     "ok": true
    }
   },
@@ -319,7 +319,7 @@
    "pair": {
     "file": "pair/wash.mp3",
     "text": "wash. washed.",
-    "bytes": 11664,
+    "bytes": 12672,
     "ok": true
    },
    "inf": {
@@ -337,7 +337,7 @@
    "sent": {
     "file": "sent/wash.mp3",
     "text": "I washed my shoes last weekend.",
-    "bytes": 13248,
+    "bytes": 13968,
     "ok": true
    }
   },
@@ -345,7 +345,7 @@
    "pair": {
     "file": "pair/visit.mp3",
     "text": "visit. visited.",
-    "bytes": 12672,
+    "bytes": 11952,
     "ok": true
    },
    "inf": {
@@ -363,7 +363,7 @@
    "sent": {
     "file": "sent/visit.mp3",
     "text": "Last summer we visited our cousins in Tainan.",
-    "bytes": 18288,
+    "bytes": 18144,
     "ok": true
    }
   },
@@ -389,7 +389,7 @@
    "sent": {
     "file": "sent/answer.mp3",
     "text": "Tina answered three questions in class yesterday.",
-    "bytes": 19728,
+    "bytes": 18144,
     "ok": true
    }
   },
@@ -397,7 +397,7 @@
    "pair": {
     "file": "pair/brush.mp3",
     "text": "brush. brushed.",
-    "bytes": 11664,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -415,7 +415,7 @@
    "sent": {
     "file": "sent/brush.mp3",
     "text": "This morning I brushed my teeth before breakfast.",
-    "bytes": 18720,
+    "bytes": 18576,
     "ok": true
    }
   },
@@ -423,7 +423,7 @@
    "pair": {
     "file": "pair/fish.mp3",
     "text": "fish. fished.",
-    "bytes": 11232,
+    "bytes": 11664,
     "ok": true
    },
    "inf": {
@@ -441,7 +441,7 @@
    "sent": {
     "file": "sent/fish.mp3",
     "text": "We fished by the river last Saturday.",
-    "bytes": 14544,
+    "bytes": 14112,
     "ok": true
    }
   },
@@ -449,7 +449,7 @@
    "pair": {
     "file": "pair/miss.mp3",
     "text": "miss. missed.",
-    "bytes": 11232,
+    "bytes": 11808,
     "ok": true
    },
    "inf": {
@@ -467,7 +467,7 @@
    "sent": {
     "file": "sent/miss.mp3",
     "text": "I missed my dog at camp last summer.",
-    "bytes": 14688,
+    "bytes": 14400,
     "ok": true
    }
   },
@@ -475,13 +475,13 @@
    "pair": {
     "file": "pair/need.mp3",
     "text": "need. needed.",
-    "bytes": 10224,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/need.mp3",
     "text": "need",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -493,7 +493,7 @@
    "sent": {
     "file": "sent/need.mp3",
     "text": "We needed more paper for our art project yesterday.",
-    "bytes": 20304,
+    "bytes": 18432,
     "ok": true
    }
   },
@@ -501,7 +501,7 @@
    "pair": {
     "file": "pair/show.mp3",
     "text": "show. showed.",
-    "bytes": 11232,
+    "bytes": 11952,
     "ok": true
    },
    "inf": {
@@ -519,7 +519,7 @@
    "sent": {
     "file": "sent/show.mp3",
     "text": "Last Monday Leo showed us his new kite.",
-    "bytes": 16416,
+    "bytes": 17136,
     "ok": true
    }
   },
@@ -527,7 +527,7 @@
    "pair": {
     "file": "pair/start.mp3",
     "text": "start. started.",
-    "bytes": 12528,
+    "bytes": 12672,
     "ok": true
    },
    "inf": {
@@ -545,7 +545,7 @@
    "sent": {
     "file": "sent/start.mp3",
     "text": "The game started two hours ago.",
-    "bytes": 13680,
+    "bytes": 13536,
     "ok": true
    }
   },
@@ -553,7 +553,7 @@
    "pair": {
     "file": "pair/work.mp3",
     "text": "work. worked.",
-    "bytes": 10656,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -571,7 +571,7 @@
    "sent": {
     "file": "sent/work.mp3",
     "text": "Dad worked at home last Friday.",
-    "bytes": 13392,
+    "bytes": 13248,
     "ok": true
    }
   },
@@ -579,7 +579,7 @@
    "pair": {
     "file": "pair/listen.mp3",
     "text": "listen. listened.",
-    "bytes": 11520,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -597,7 +597,7 @@
    "sent": {
     "file": "sent/listen.mp3",
     "text": "Yesterday evening we listened to a story on the radio.",
-    "bytes": 20592,
+    "bytes": 19296,
     "ok": true
    }
   },
@@ -605,7 +605,7 @@
    "pair": {
     "file": "pair/finish.mp3",
     "text": "finish. finished.",
-    "bytes": 12096,
+    "bytes": 12816,
     "ok": true
    },
    "inf": {
@@ -623,7 +623,7 @@
    "sent": {
     "file": "sent/finish.mp3",
     "text": "I finished my puzzle last night.",
-    "bytes": 13680,
+    "bytes": 13824,
     "ok": true
    }
   },
@@ -631,7 +631,7 @@
    "pair": {
     "file": "pair/climb.mp3",
     "text": "climb. climbed.",
-    "bytes": 10944,
+    "bytes": 11520,
     "ok": true
    },
    "inf": {
@@ -649,7 +649,7 @@
    "sent": {
     "file": "sent/climb.mp3",
     "text": "Last weekend we climbed a hill near our house.",
-    "bytes": 17424,
+    "bytes": 16704,
     "ok": true
    }
   },
@@ -669,13 +669,13 @@
    "pt": {
     "file": "pt/kick.mp3",
     "text": "kicked",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/kick.mp3",
     "text": "Yesterday Amy kicked the ball into the net.",
-    "bytes": 17136,
+    "bytes": 16272,
     "ok": true
    }
   },
@@ -683,7 +683,7 @@
    "pair": {
     "file": "pair/laugh.mp3",
     "text": "laugh. laughed.",
-    "bytes": 11232,
+    "bytes": 11664,
     "ok": true
    },
    "inf": {
@@ -701,7 +701,7 @@
    "sent": {
     "file": "sent/laugh.mp3",
     "text": "We laughed at Ben's joke this morning.",
-    "bytes": 14112,
+    "bytes": 13536,
     "ok": true
    }
   },
@@ -709,7 +709,7 @@
    "pair": {
     "file": "pair/paint.mp3",
     "text": "paint. painted.",
-    "bytes": 11376,
+    "bytes": 11520,
     "ok": true
    },
    "inf": {
@@ -727,7 +727,7 @@
    "sent": {
     "file": "sent/paint.mp3",
     "text": "Last Wednesday I painted a picture of my cat.",
-    "bytes": 18576,
+    "bytes": 17280,
     "ok": true
    }
   },
@@ -753,7 +753,7 @@
    "sent": {
     "file": "sent/pull.mp3",
     "text": "Sam pulled the wagon up the hill yesterday.",
-    "bytes": 16416,
+    "bytes": 15696,
     "ok": true
    }
   },
@@ -761,7 +761,7 @@
    "pair": {
     "file": "pair/push.mp3",
     "text": "push. pushed.",
-    "bytes": 11232,
+    "bytes": 11664,
     "ok": true
    },
    "inf": {
@@ -779,7 +779,7 @@
    "sent": {
     "file": "sent/push.mp3",
     "text": "Yesterday afternoon I pushed my sister on the swing.",
-    "bytes": 20736,
+    "bytes": 18144,
     "ok": true
    }
   },
@@ -787,13 +787,13 @@
    "pair": {
     "file": "pair/turn.mp3",
     "text": "turn. turned.",
-    "bytes": 9648,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/turn.mp3",
     "text": "turn",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -805,7 +805,7 @@
    "sent": {
     "file": "sent/turn.mp3",
     "text": "The bus turned left at the library this morning.",
-    "bytes": 17568,
+    "bytes": 17856,
     "ok": true
    }
   },
@@ -831,7 +831,7 @@
    "sent": {
     "file": "sent/wait.mp3",
     "text": "We waited for the bus in the rain yesterday.",
-    "bytes": 15984,
+    "bytes": 15552,
     "ok": true
    }
   },
@@ -839,13 +839,13 @@
    "pair": {
     "file": "pair/learn.mp3",
     "text": "learn. learned.",
-    "bytes": 10368,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/learn.mp3",
     "text": "learn",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -857,7 +857,7 @@
    "sent": {
     "file": "sent/learn.mp3",
     "text": "Last month I learned a new song.",
-    "bytes": 13824,
+    "bytes": 12816,
     "ok": true
    }
   },
@@ -865,7 +865,7 @@
    "pair": {
     "file": "pair/rain.mp3",
     "text": "rain. rained.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -883,7 +883,7 @@
    "sent": {
     "file": "sent/rain.mp3",
     "text": "It rained all day last Sunday.",
-    "bytes": 12816,
+    "bytes": 12528,
     "ok": true
    }
   },
@@ -891,7 +891,7 @@
    "pair": {
     "file": "pair/smell.mp3",
     "text": "smell. smelled.",
-    "bytes": 11520,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -909,7 +909,7 @@
    "sent": {
     "file": "sent/smell.mp3",
     "text": "I smelled fresh bread on my way to school this morning.",
-    "bytes": 19296,
+    "bytes": 19008,
     "ok": true
    }
   },
@@ -917,7 +917,7 @@
    "pair": {
     "file": "pair/snow.mp3",
     "text": "snow. snowed.",
-    "bytes": 11232,
+    "bytes": 12384,
     "ok": true
    },
    "inf": {
@@ -943,7 +943,7 @@
    "pair": {
     "file": "pair/spell.mp3",
     "text": "spell. spelled.",
-    "bytes": 11520,
+    "bytes": 12096,
     "ok": true
    },
    "inf": {
@@ -961,7 +961,7 @@
    "sent": {
     "file": "sent/spell.mp3",
     "text": "Yesterday I spelled every word right.",
-    "bytes": 15984,
+    "bytes": 15264,
     "ok": true
    }
   },
@@ -969,7 +969,7 @@
    "pair": {
     "file": "pair/thank.mp3",
     "text": "thank. thanked.",
-    "bytes": 11520,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -987,7 +987,7 @@
    "sent": {
     "file": "sent/thank.mp3",
     "text": "We thanked our coach after the game last night.",
-    "bytes": 16992,
+    "bytes": 15840,
     "ok": true
    }
   },
@@ -995,7 +995,7 @@
    "pair": {
     "file": "pair/touch.mp3",
     "text": "touch. touched.",
-    "bytes": 10656,
+    "bytes": 11664,
     "ok": true
    },
    "inf": {
@@ -1013,7 +1013,7 @@
    "sent": {
     "file": "sent/touch.mp3",
     "text": "Three days ago I touched a starfish at the aquarium.",
-    "bytes": 20304,
+    "bytes": 19008,
     "ok": true
    }
   },
@@ -1039,7 +1039,7 @@
    "sent": {
     "file": "sent/like.mp3",
     "text": "I liked the story we read yesterday.",
-    "bytes": 14976,
+    "bytes": 14544,
     "ok": true
    }
   },
@@ -1065,7 +1065,7 @@
    "sent": {
     "file": "sent/live.mp3",
     "text": "Last year we lived near the beach.",
-    "bytes": 12960,
+    "bytes": 13248,
     "ok": true
    }
   },
@@ -1073,7 +1073,7 @@
    "pair": {
     "file": "pair/dance.mp3",
     "text": "dance. danced.",
-    "bytes": 11664,
+    "bytes": 11808,
     "ok": true
    },
    "inf": {
@@ -1091,7 +1091,7 @@
    "sent": {
     "file": "sent/dance.mp3",
     "text": "We danced at the school party last Friday.",
-    "bytes": 16704,
+    "bytes": 15984,
     "ok": true
    }
   },
@@ -1099,7 +1099,7 @@
    "pair": {
     "file": "pair/use.mp3",
     "text": "use. used.",
-    "bytes": 11520,
+    "bytes": 12096,
     "ok": true
    },
    "inf": {
@@ -1117,7 +1117,7 @@
    "sent": {
     "file": "sent/use.mp3",
     "text": "This morning I used a ruler to draw a line.",
-    "bytes": 17280,
+    "bytes": 16704,
     "ok": true
    }
   },
@@ -1143,7 +1143,7 @@
    "sent": {
     "file": "sent/love.mp3",
     "text": "My friends loved the cake I made last night.",
-    "bytes": 17424,
+    "bytes": 17280,
     "ok": true
    }
   },
@@ -1169,7 +1169,7 @@
    "sent": {
     "file": "sent/move.mp3",
     "text": "We moved to Taipei last summer.",
-    "bytes": 13104,
+    "bytes": 13680,
     "ok": true
    }
   },
@@ -1177,7 +1177,7 @@
    "pair": {
     "file": "pair/close.mp3",
     "text": "close. closed.",
-    "bytes": 11952,
+    "bytes": 11664,
     "ok": true
    },
    "inf": {
@@ -1195,7 +1195,7 @@
    "sent": {
     "file": "sent/close.mp3",
     "text": "Two hours ago Mia closed the window.",
-    "bytes": 15264,
+    "bytes": 14112,
     "ok": true
    }
   },
@@ -1203,7 +1203,7 @@
    "pair": {
     "file": "pair/smile.mp3",
     "text": "smile. smiled.",
-    "bytes": 11808,
+    "bytes": 13536,
     "ok": true
    },
    "inf": {
@@ -1221,7 +1221,7 @@
    "sent": {
     "file": "sent/smile.mp3",
     "text": "The baby smiled at me yesterday.",
-    "bytes": 13536,
+    "bytes": 13824,
     "ok": true
    }
   },
@@ -1235,7 +1235,7 @@
    "inf": {
     "file": "inf/hope.mp3",
     "text": "hope",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -1247,7 +1247,7 @@
    "sent": {
     "file": "sent/hope.mp3",
     "text": "Last night I hoped for snow.",
-    "bytes": 12096,
+    "bytes": 12240,
     "ok": true
    }
   },
@@ -1255,7 +1255,7 @@
    "pair": {
     "file": "pair/bake.mp3",
     "text": "bake. baked.",
-    "bytes": 10656,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -1273,7 +1273,7 @@
    "sent": {
     "file": "sent/bake.mp3",
     "text": "Dad and I baked cookies last weekend.",
-    "bytes": 15408,
+    "bytes": 15120,
     "ok": true
    }
   },
@@ -1281,7 +1281,7 @@
    "pair": {
     "file": "pair/skate.mp3",
     "text": "skate. skated.",
-    "bytes": 12672,
+    "bytes": 12528,
     "ok": true
    },
    "inf": {
@@ -1299,7 +1299,7 @@
    "sent": {
     "file": "sent/skate.mp3",
     "text": "We skated on the ice last winter.",
-    "bytes": 14544,
+    "bytes": 13680,
     "ok": true
    }
   },
@@ -1307,7 +1307,7 @@
    "pair": {
     "file": "pair/arrive.mp3",
     "text": "arrive. arrived.",
-    "bytes": 12240,
+    "bytes": 12672,
     "ok": true
    },
    "inf": {
@@ -1325,7 +1325,7 @@
    "sent": {
     "file": "sent/arrive.mp3",
     "text": "Our train arrived an hour ago.",
-    "bytes": 12672,
+    "bytes": 12240,
     "ok": true
    }
   },
@@ -1351,7 +1351,7 @@
    "sent": {
     "file": "sent/hike.mp3",
     "text": "Last Sunday we hiked in the mountains.",
-    "bytes": 14976,
+    "bytes": 14400,
     "ok": true
    }
   },
@@ -1377,7 +1377,7 @@
    "sent": {
     "file": "sent/taste.mp3",
     "text": "Yesterday I tasted mango ice cream for the first time.",
-    "bytes": 21456,
+    "bytes": 20592,
     "ok": true
    }
   },
@@ -1385,7 +1385,7 @@
    "pair": {
     "file": "pair/welcome.mp3",
     "text": "welcome. welcomed.",
-    "bytes": 12096,
+    "bytes": 12528,
     "ok": true
    },
    "inf": {
@@ -1403,7 +1403,7 @@
    "sent": {
     "file": "sent/welcome.mp3",
     "text": "Our class welcomed a new student last Monday.",
-    "bytes": 18000,
+    "bytes": 17712,
     "ok": true
    }
   },
@@ -1411,7 +1411,7 @@
    "pair": {
     "file": "pair/stop.mp3",
     "text": "stop. stopped.",
-    "bytes": 12384,
+    "bytes": 11808,
     "ok": true
    },
    "inf": {
@@ -1429,7 +1429,7 @@
    "sent": {
     "file": "sent/stop.mp3",
     "text": "The bus stopped in front of our school this morning.",
-    "bytes": 17568,
+    "bytes": 16128,
     "ok": true
    }
   },
@@ -1455,7 +1455,7 @@
    "sent": {
     "file": "sent/plan.mp3",
     "text": "We planned a picnic last night.",
-    "bytes": 13104,
+    "bytes": 13392,
     "ok": true
    }
   },
@@ -1463,7 +1463,7 @@
    "pair": {
     "file": "pair/shop.mp3",
     "text": "shop. shopped.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -1481,7 +1481,7 @@
    "sent": {
     "file": "sent/shop.mp3",
     "text": "Last Saturday we shopped for school supplies.",
-    "bytes": 17568,
+    "bytes": 16416,
     "ok": true
    }
   },
@@ -1495,7 +1495,7 @@
    "inf": {
     "file": "inf/hop.mp3",
     "text": "hop",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -1507,7 +1507,7 @@
    "sent": {
     "file": "sent/hop.mp3",
     "text": "Yesterday I hopped on one foot across the room.",
-    "bytes": 18288,
+    "bytes": 16416,
     "ok": true
    }
   },
@@ -1515,7 +1515,7 @@
    "pair": {
     "file": "pair/clap.mp3",
     "text": "clap. clapped.",
-    "bytes": 11520,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -1533,7 +1533,7 @@
    "sent": {
     "file": "sent/clap.mp3",
     "text": "Everyone clapped after the show last night.",
-    "bytes": 16704,
+    "bytes": 15408,
     "ok": true
    }
   },
@@ -1541,13 +1541,13 @@
    "pair": {
     "file": "pair/hug.mp3",
     "text": "hug. hugged.",
-    "bytes": 9648,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/hug.mp3",
     "text": "hug",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -1559,7 +1559,7 @@
    "sent": {
     "file": "sent/hug.mp3",
     "text": "I hugged Grandma at the station yesterday.",
-    "bytes": 16848,
+    "bytes": 16128,
     "ok": true
    }
   },
@@ -1567,7 +1567,7 @@
    "pair": {
     "file": "pair/drop.mp3",
     "text": "drop. dropped.",
-    "bytes": 11376,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -1585,7 +1585,7 @@
    "sent": {
     "file": "sent/drop.mp3",
     "text": "This morning I dropped my pencil under my desk.",
-    "bytes": 18576,
+    "bytes": 17280,
     "ok": true
    }
   },
@@ -1611,7 +1611,7 @@
    "sent": {
     "file": "sent/skip.mp3",
     "text": "We skipped rope at recess yesterday.",
-    "bytes": 14976,
+    "bytes": 14688,
     "ok": true
    }
   },
@@ -1637,7 +1637,7 @@
    "sent": {
     "file": "sent/mop.mp3",
     "text": "Dad mopped the kitchen floor two hours ago.",
-    "bytes": 16560,
+    "bytes": 16416,
     "ok": true
    }
   },
@@ -1645,7 +1645,7 @@
    "pair": {
     "file": "pair/study.mp3",
     "text": "study. studied.",
-    "bytes": 12240,
+    "bytes": 12816,
     "ok": true
    },
    "inf": {
@@ -1663,7 +1663,7 @@
    "sent": {
     "file": "sent/study.mp3",
     "text": "Last night I studied for my English test.",
-    "bytes": 17136,
+    "bytes": 16704,
     "ok": true
    }
   },
@@ -1671,13 +1671,13 @@
    "pair": {
     "file": "pair/cry.mp3",
     "text": "cry. cried.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
     "file": "inf/cry.mp3",
     "text": "cry",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -1689,7 +1689,7 @@
    "sent": {
     "file": "sent/cry.mp3",
     "text": "The baby cried for a few minutes this morning.",
-    "bytes": 16848,
+    "bytes": 17136,
     "ok": true
    }
   },
@@ -1703,7 +1703,7 @@
    "inf": {
     "file": "inf/try.mp3",
     "text": "try",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -1715,7 +1715,7 @@
    "sent": {
     "file": "sent/try.mp3",
     "text": "Yesterday I tried a new game.",
-    "bytes": 13248,
+    "bytes": 12096,
     "ok": true
    }
   },
@@ -1723,7 +1723,7 @@
    "pair": {
     "file": "pair/carry.mp3",
     "text": "carry. carried.",
-    "bytes": 10368,
+    "bytes": 11664,
     "ok": true
    },
    "inf": {
@@ -1741,7 +1741,7 @@
    "sent": {
     "file": "sent/carry.mp3",
     "text": "Last weekend we carried boxes upstairs.",
-    "bytes": 18000,
+    "bytes": 16992,
     "ok": true
    }
   },
@@ -1767,7 +1767,7 @@
    "sent": {
     "file": "sent/worry.mp3",
     "text": "I worried about my lost kitten last night.",
-    "bytes": 16704,
+    "bytes": 16128,
     "ok": true
    }
   },
@@ -1775,13 +1775,13 @@
    "pair": {
     "file": "pair/hurry.mp3",
     "text": "hurry. hurried.",
-    "bytes": 10224,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/hurry.mp3",
     "text": "hurry",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -1793,7 +1793,7 @@
    "sent": {
     "file": "sent/hurry.mp3",
     "text": "We hurried home before the storm yesterday.",
-    "bytes": 16704,
+    "bytes": 15984,
     "ok": true
    }
   },
@@ -1801,7 +1801,7 @@
    "pair": {
     "file": "pair/marry.mp3",
     "text": "marry. married.",
-    "bytes": 10656,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -1819,7 +1819,7 @@
    "sent": {
     "file": "sent/marry.mp3",
     "text": "My aunt married her best friend last spring.",
-    "bytes": 16704,
+    "bytes": 15264,
     "ok": true
    }
   },
@@ -1827,7 +1827,7 @@
    "pair": {
     "file": "pair/copy.mp3",
     "text": "copy. copied.",
-    "bytes": 11376,
+    "bytes": 11520,
     "ok": true
    },
    "inf": {
@@ -1845,7 +1845,7 @@
    "sent": {
     "file": "sent/copy.mp3",
     "text": "This morning I copied the words from the board.",
-    "bytes": 17280,
+    "bytes": 15984,
     "ok": true
    }
   },
@@ -1853,13 +1853,13 @@
    "pair": {
     "file": "pair/dry.mp3",
     "text": "dry. dried.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
     "file": "inf/dry.mp3",
     "text": "dry",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -1871,7 +1871,7 @@
    "sent": {
     "file": "sent/dry.mp3",
     "text": "I dried the dishes after dinner last night.",
-    "bytes": 16704,
+    "bytes": 15984,
     "ok": true
    }
   },
@@ -1879,7 +1879,7 @@
    "pair": {
     "file": "pair/reply.mp3",
     "text": "reply. replied.",
-    "bytes": 12096,
+    "bytes": 12672,
     "ok": true
    },
    "inf": {
@@ -1897,7 +1897,7 @@
    "sent": {
     "file": "sent/reply.mp3",
     "text": "Amy replied to my message an hour ago.",
-    "bytes": 16704,
+    "bytes": 15264,
     "ok": true
    }
   },
@@ -1905,7 +1905,7 @@
    "pair": {
     "file": "pair/tidy.mp3",
     "text": "tidy. tidied.",
-    "bytes": 11232,
+    "bytes": 12096,
     "ok": true
    },
    "inf": {
@@ -1923,7 +1923,7 @@
    "sent": {
     "file": "sent/tidy.mp3",
     "text": "We tidied our room last Sunday.",
-    "bytes": 13392,
+    "bytes": 13104,
     "ok": true
    }
   },
@@ -1931,7 +1931,7 @@
    "pair": {
     "file": "pair/empty.mp3",
     "text": "empty. emptied.",
-    "bytes": 11232,
+    "bytes": 11808,
     "ok": true
    },
    "inf": {
@@ -1949,7 +1949,7 @@
    "sent": {
     "file": "sent/empty.mp3",
     "text": "Yesterday Ben emptied his backpack onto the bed.",
-    "bytes": 19152,
+    "bytes": 18576,
     "ok": true
    }
   },
@@ -1957,13 +1957,13 @@
    "pair": {
     "file": "pair/bury.mp3",
     "text": "bury. buried.",
-    "bytes": 10512,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/bury.mp3",
     "text": "bury",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -1975,7 +1975,7 @@
    "sent": {
     "file": "sent/bury.mp3",
     "text": "Our dog buried a bone in the yard two days ago.",
-    "bytes": 17856,
+    "bytes": 18288,
     "ok": true
    }
   },
@@ -1983,7 +1983,7 @@
    "pair": {
     "file": "pair/apply.mp3",
     "text": "apply. applied.",
-    "bytes": 12240,
+    "bytes": 12384,
     "ok": true
    },
    "inf": {
@@ -2001,7 +2001,7 @@
    "sent": {
     "file": "sent/apply.mp3",
     "text": "This morning I applied sunscreen before going outside.",
-    "bytes": 21168,
+    "bytes": 19440,
     "ok": true
    }
   },
@@ -2009,7 +2009,7 @@
    "pair": {
     "file": "pair/spy.mp3",
     "text": "spy. spied.",
-    "bytes": 11808,
+    "bytes": 12384,
     "ok": true
    },
    "inf": {
@@ -2027,7 +2027,7 @@
    "sent": {
     "file": "sent/spy.mp3",
     "text": "Yesterday I spied a tiny bird in the bushes.",
-    "bytes": 18864,
+    "bytes": 17280,
     "ok": true
    }
   },
@@ -2041,7 +2041,7 @@
    "inf": {
     "file": "inf/play.mp3",
     "text": "play",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -2053,7 +2053,7 @@
    "sent": {
     "file": "sent/play.mp3",
     "text": "Yesterday I played soccer with my friends.",
-    "bytes": 17280,
+    "bytes": 15552,
     "ok": true
    }
   },
@@ -2061,7 +2061,7 @@
    "pair": {
     "file": "pair/stay.mp3",
     "text": "stay. stayed.",
-    "bytes": 11232,
+    "bytes": 11808,
     "ok": true
    },
    "inf": {
@@ -2079,7 +2079,7 @@
    "sent": {
     "file": "sent/stay.mp3",
     "text": "We stayed at home last weekend.",
-    "bytes": 12672,
+    "bytes": 12816,
     "ok": true
    }
   },
@@ -2087,7 +2087,7 @@
    "pair": {
     "file": "pair/enjoy.mp3",
     "text": "enjoy. enjoyed.",
-    "bytes": 11952,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -2105,7 +2105,7 @@
    "sent": {
     "file": "sent/enjoy.mp3",
     "text": "I enjoyed the school concert last night.",
-    "bytes": 15408,
+    "bytes": 15264,
     "ok": true
    }
   },
@@ -2113,7 +2113,7 @@
    "pair": {
     "file": "pair/spray.mp3",
     "text": "spray. sprayed.",
-    "bytes": 11664,
+    "bytes": 11952,
     "ok": true
    },
    "inf": {
@@ -2131,7 +2131,7 @@
    "sent": {
     "file": "sent/spray.mp3",
     "text": "This morning I sprayed water on the plants.",
-    "bytes": 16272,
+    "bytes": 14688,
     "ok": true
    }
   },
@@ -2139,7 +2139,7 @@
    "pair": {
     "file": "pair/annoy.mp3",
     "text": "annoy. annoyed.",
-    "bytes": 10944,
+    "bytes": 11664,
     "ok": true
    },
    "inf": {
@@ -2157,7 +2157,7 @@
    "sent": {
     "file": "sent/annoy.mp3",
     "text": "The loud music annoyed our neighbors last night.",
-    "bytes": 17712,
+    "bytes": 17568,
     "ok": true
    }
   },
@@ -2165,7 +2165,7 @@
    "pair": {
     "file": "pair/destroy.mp3",
     "text": "destroy. destroyed.",
-    "bytes": 12384,
+    "bytes": 12528,
     "ok": true
    },
    "inf": {
@@ -2183,7 +2183,7 @@
    "sent": {
     "file": "sent/destroy.mp3",
     "text": "A big wave destroyed our sandcastle yesterday afternoon.",
-    "bytes": 22320,
+    "bytes": 21312,
     "ok": true
    }
   },
@@ -2197,7 +2197,7 @@
    "inf": {
     "file": "inf/buy.mp3",
     "text": "buy",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -2209,7 +2209,7 @@
    "sent": {
     "file": "sent/buy.mp3",
     "text": "I bought a notebook yesterday.",
-    "bytes": 11952,
+    "bytes": 11808,
     "ok": true
    }
   },
@@ -2217,13 +2217,13 @@
    "pair": {
     "file": "pair/bring.mp3",
     "text": "bring. brought.",
-    "bytes": 10512,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/bring.mp3",
     "text": "bring",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -2235,7 +2235,7 @@
    "sent": {
     "file": "sent/bring.mp3",
     "text": "Last Friday Joy brought her guitar to school.",
-    "bytes": 17280,
+    "bytes": 16848,
     "ok": true
    }
   },
@@ -2261,7 +2261,7 @@
    "sent": {
     "file": "sent/think.mp3",
     "text": "I thought of a funny name for our team last night.",
-    "bytes": 17280,
+    "bytes": 17136,
     "ok": true
    }
   },
@@ -2269,7 +2269,7 @@
    "pair": {
     "file": "pair/catch.mp3",
     "text": "catch. caught.",
-    "bytes": 11232,
+    "bytes": 11952,
     "ok": true
    },
    "inf": {
@@ -2287,7 +2287,7 @@
    "sent": {
     "file": "sent/catch.mp3",
     "text": "Yesterday Andy caught the ball with one hand.",
-    "bytes": 17424,
+    "bytes": 16416,
     "ok": true
    }
   },
@@ -2295,7 +2295,7 @@
    "pair": {
     "file": "pair/teach.mp3",
     "text": "teach. taught.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -2313,7 +2313,7 @@
    "sent": {
     "file": "sent/teach.mp3",
     "text": "Last summer my uncle taught me how to swim.",
-    "bytes": 16848,
+    "bytes": 15840,
     "ok": true
    }
   },
@@ -2321,7 +2321,7 @@
    "pair": {
     "file": "pair/fight.mp3",
     "text": "fight. fought.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -2339,7 +2339,7 @@
    "sent": {
     "file": "sent/fight.mp3",
     "text": "My brothers fought over a toy yesterday.",
-    "bytes": 16128,
+    "bytes": 15408,
     "ok": true
    }
   },
@@ -2347,7 +2347,7 @@
    "pair": {
     "file": "pair/grow.mp3",
     "text": "grow. grew.",
-    "bytes": 11232,
+    "bytes": 10512,
     "ok": true
    },
    "inf": {
@@ -2359,13 +2359,13 @@
    "pt": {
     "file": "pt/grow.mp3",
     "text": "grew",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/grow.mp3",
     "text": "We grew tomatoes on our balcony last spring.",
-    "bytes": 17568,
+    "bytes": 17136,
     "ok": true
    }
   },
@@ -2373,7 +2373,7 @@
    "pair": {
     "file": "pair/throw.mp3",
     "text": "throw. threw.",
-    "bytes": 9360,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -2385,13 +2385,13 @@
    "pt": {
     "file": "pt/throw.mp3",
     "text": "threw",
-    "bytes": 4464,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/throw.mp3",
     "text": "I threw a ball to my dog this morning.",
-    "bytes": 14544,
+    "bytes": 14256,
     "ok": true
    }
   },
@@ -2399,25 +2399,25 @@
    "pair": {
     "file": "pair/know.mp3",
     "text": "know. knew.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
     "file": "inf/know.mp3",
     "text": "know",
-    "bytes": 4464,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/know.mp3",
     "text": "knew",
-    "bytes": 4464,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/know.mp3",
     "text": "Yesterday I knew the answer to the last question.",
-    "bytes": 19152,
+    "bytes": 16848,
     "ok": true
    }
   },
@@ -2425,7 +2425,7 @@
    "pair": {
     "file": "pair/fly.mp3",
     "text": "fly. flew.",
-    "bytes": 10656,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -2443,7 +2443,7 @@
    "sent": {
     "file": "sent/fly.mp3",
     "text": "A butterfly flew into our classroom last Wednesday.",
-    "bytes": 20016,
+    "bytes": 19440,
     "ok": true
    }
   },
@@ -2451,7 +2451,7 @@
    "pair": {
     "file": "pair/draw.mp3",
     "text": "draw. drew.",
-    "bytes": 9648,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -2463,13 +2463,13 @@
    "pt": {
     "file": "pt/draw.mp3",
     "text": "drew",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/draw.mp3",
     "text": "Last night I drew a dragon in my notebook.",
-    "bytes": 16848,
+    "bytes": 15840,
     "ok": true
    }
   },
@@ -2477,7 +2477,7 @@
    "pair": {
     "file": "pair/blow.mp3",
     "text": "blow. blew.",
-    "bytes": 9648,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -2489,13 +2489,13 @@
    "pt": {
     "file": "pt/blow.mp3",
     "text": "blew",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/blow.mp3",
     "text": "The wind blew my hat off yesterday afternoon.",
-    "bytes": 17568,
+    "bytes": 16416,
     "ok": true
    }
   },
@@ -2503,7 +2503,7 @@
    "pair": {
     "file": "pair/sing.mp3",
     "text": "sing. sang.",
-    "bytes": 10512,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -2521,7 +2521,7 @@
    "sent": {
     "file": "sent/sing.mp3",
     "text": "We sang a song for Mom last Sunday.",
-    "bytes": 15264,
+    "bytes": 14400,
     "ok": true
    }
   },
@@ -2529,7 +2529,7 @@
    "pair": {
     "file": "pair/swim.mp3",
     "text": "swim. swam.",
-    "bytes": 11232,
+    "bytes": 12528,
     "ok": true
    },
    "inf": {
@@ -2547,7 +2547,7 @@
    "sent": {
     "file": "sent/swim.mp3",
     "text": "Last summer I swam in the sea.",
-    "bytes": 13392,
+    "bytes": 12672,
     "ok": true
    }
   },
@@ -2573,7 +2573,7 @@
    "sent": {
     "file": "sent/drink.mp3",
     "text": "I drank a glass of milk this morning.",
-    "bytes": 14832,
+    "bytes": 14112,
     "ok": true
    }
   },
@@ -2581,7 +2581,7 @@
    "pair": {
     "file": "pair/begin.mp3",
     "text": "begin. began.",
-    "bytes": 11088,
+    "bytes": 12528,
     "ok": true
    },
    "inf": {
@@ -2599,7 +2599,7 @@
    "sent": {
     "file": "sent/begin.mp3",
     "text": "The concert began an hour ago.",
-    "bytes": 13680,
+    "bytes": 12528,
     "ok": true
    }
   },
@@ -2607,13 +2607,13 @@
    "pair": {
     "file": "pair/ring.mp3",
     "text": "ring. rang.",
-    "bytes": 10224,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/ring.mp3",
     "text": "ring",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -2625,7 +2625,7 @@
    "sent": {
     "file": "sent/ring.mp3",
     "text": "The school bell rang five minutes ago.",
-    "bytes": 15120,
+    "bytes": 15264,
     "ok": true
    }
   },
@@ -2651,7 +2651,7 @@
    "sent": {
     "file": "sent/sit.mp3",
     "text": "Yesterday I sat next to Emma on the bus.",
-    "bytes": 17856,
+    "bytes": 15984,
     "ok": true
    }
   },
@@ -2665,7 +2665,7 @@
    "inf": {
     "file": "inf/give.mp3",
     "text": "give",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -2677,7 +2677,7 @@
    "sent": {
     "file": "sent/give.mp3",
     "text": "My friend gave me a sticker last Friday.",
-    "bytes": 15840,
+    "bytes": 15120,
     "ok": true
    }
   },
@@ -2685,7 +2685,7 @@
    "pair": {
     "file": "pair/forgive.mp3",
     "text": "forgive. forgave.",
-    "bytes": 12528,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -2703,7 +2703,7 @@
    "sent": {
     "file": "sent/forgive.mp3",
     "text": "Yesterday I forgave my brother for breaking my toy.",
-    "bytes": 20592,
+    "bytes": 19008,
     "ok": true
    }
   },
@@ -2711,13 +2711,13 @@
    "pair": {
     "file": "pair/run.mp3",
     "text": "run. ran.",
-    "bytes": 9936,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/run.mp3",
     "text": "run",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -2729,7 +2729,7 @@
    "sent": {
     "file": "sent/run.mp3",
     "text": "We ran around the playground this morning.",
-    "bytes": 14832,
+    "bytes": 15120,
     "ok": true
    }
   },
@@ -2755,7 +2755,7 @@
    "sent": {
     "file": "sent/come.mp3",
     "text": "My cousins came over for dinner last night.",
-    "bytes": 16704,
+    "bytes": 17136,
     "ok": true
    }
   },
@@ -2763,7 +2763,7 @@
    "pair": {
     "file": "pair/become.mp3",
     "text": "become. became.",
-    "bytes": 11520,
+    "bytes": 12528,
     "ok": true
    },
    "inf": {
@@ -2781,7 +2781,7 @@
    "sent": {
     "file": "sent/become.mp3",
     "text": "Last month Lily became our team captain.",
-    "bytes": 16704,
+    "bytes": 16848,
     "ok": true
    }
   },
@@ -2789,13 +2789,13 @@
    "pair": {
     "file": "pair/ride.mp3",
     "text": "ride. rode.",
-    "bytes": 11088,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/ride.mp3",
     "text": "ride",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -2807,7 +2807,7 @@
    "sent": {
     "file": "sent/ride.mp3",
     "text": "I rode my bike to the park yesterday.",
-    "bytes": 15120,
+    "bytes": 14688,
     "ok": true
    }
   },
@@ -2815,7 +2815,7 @@
    "pair": {
     "file": "pair/drive.mp3",
     "text": "drive. drove.",
-    "bytes": 11088,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -2833,7 +2833,7 @@
    "sent": {
     "file": "sent/drive.mp3",
     "text": "Mom drove us to the zoo last weekend.",
-    "bytes": 15696,
+    "bytes": 14832,
     "ok": true
    }
   },
@@ -2841,7 +2841,7 @@
    "pair": {
     "file": "pair/write.mp3",
     "text": "write. wrote.",
-    "bytes": 10224,
+    "bytes": 11088,
     "ok": true
    },
    "inf": {
@@ -2873,19 +2873,19 @@
    "inf": {
     "file": "inf/win.mp3",
     "text": "win",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/win.mp3",
     "text": "won",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/win.mp3",
     "text": "Our team won the game last Saturday.",
-    "bytes": 14400,
+    "bytes": 14112,
     "ok": true
    }
   },
@@ -2893,7 +2893,7 @@
    "pair": {
     "file": "pair/shine.mp3",
     "text": "shine. shone.",
-    "bytes": 11232,
+    "bytes": 11952,
     "ok": true
    },
    "inf": {
@@ -2911,7 +2911,7 @@
    "sent": {
     "file": "sent/shine.mp3",
     "text": "The sun shone through my window this morning.",
-    "bytes": 15264,
+    "bytes": 15840,
     "ok": true
    }
   },
@@ -2919,7 +2919,7 @@
    "pair": {
     "file": "pair/rise.mp3",
     "text": "rise. rose.",
-    "bytes": 11664,
+    "bytes": 12384,
     "ok": true
    },
    "inf": {
@@ -2957,13 +2957,13 @@
    "pt": {
     "file": "pt/get.mp3",
     "text": "got",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/get.mp3",
     "text": "I got a birthday card yesterday.",
-    "bytes": 13680,
+    "bytes": 14256,
     "ok": true
    }
   },
@@ -2971,7 +2971,7 @@
    "pair": {
     "file": "pair/forget.mp3",
     "text": "forget. forgot.",
-    "bytes": 12672,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -2989,7 +2989,7 @@
    "sent": {
     "file": "sent/forget.mp3",
     "text": "This morning I forgot my lunch box.",
-    "bytes": 15264,
+    "bytes": 14256,
     "ok": true
    }
   },
@@ -3015,7 +3015,7 @@
    "sent": {
     "file": "sent/break.mp3",
     "text": "Our cat broke a cup two days ago.",
-    "bytes": 14256,
+    "bytes": 14400,
     "ok": true
    }
   },
@@ -3023,13 +3023,13 @@
    "pair": {
     "file": "pair/wear.mp3",
     "text": "wear. wore.",
-    "bytes": 9936,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/wear.mp3",
     "text": "wear",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -3049,7 +3049,7 @@
    "pair": {
     "file": "pair/speak.mp3",
     "text": "speak. spoke.",
-    "bytes": 12240,
+    "bytes": 11808,
     "ok": true
    },
    "inf": {
@@ -3067,7 +3067,7 @@
    "sent": {
     "file": "sent/speak.mp3",
     "text": "Yesterday we spoke English in class.",
-    "bytes": 15984,
+    "bytes": 15264,
     "ok": true
    }
   },
@@ -3075,7 +3075,7 @@
    "pair": {
     "file": "pair/steal.mp3",
     "text": "steal. stole.",
-    "bytes": 11232,
+    "bytes": 12384,
     "ok": true
    },
    "inf": {
@@ -3093,7 +3093,7 @@
    "sent": {
     "file": "sent/steal.mp3",
     "text": "A monkey stole my banana at the zoo last summer.",
-    "bytes": 18432,
+    "bytes": 17136,
     "ok": true
    }
   },
@@ -3127,7 +3127,7 @@
    "pair": {
     "file": "pair/choose.mp3",
     "text": "choose. chose.",
-    "bytes": 12096,
+    "bytes": 12816,
     "ok": true
    },
    "inf": {
@@ -3145,7 +3145,7 @@
    "sent": {
     "file": "sent/choose.mp3",
     "text": "Yesterday we chose a name for our puppy.",
-    "bytes": 16272,
+    "bytes": 15120,
     "ok": true
    }
   },
@@ -3153,7 +3153,7 @@
    "pair": {
     "file": "pair/freeze.mp3",
     "text": "freeze. froze.",
-    "bytes": 11952,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -3171,7 +3171,7 @@
    "sent": {
     "file": "sent/freeze.mp3",
     "text": "The pond froze last winter.",
-    "bytes": 12528,
+    "bytes": 11952,
     "ok": true
    }
   },
@@ -3179,7 +3179,7 @@
    "pair": {
     "file": "pair/meet.mp3",
     "text": "meet. met.",
-    "bytes": 10944,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -3197,7 +3197,7 @@
    "sent": {
     "file": "sent/meet.mp3",
     "text": "I met my favorite singer last month.",
-    "bytes": 15120,
+    "bytes": 14544,
     "ok": true
    }
   },
@@ -3205,7 +3205,7 @@
    "pair": {
     "file": "pair/feel.mp3",
     "text": "feel. felt.",
-    "bytes": 10368,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -3223,7 +3223,7 @@
    "sent": {
     "file": "sent/feel.mp3",
     "text": "I felt nervous before my test yesterday.",
-    "bytes": 17424,
+    "bytes": 16560,
     "ok": true
    }
   },
@@ -3231,7 +3231,7 @@
    "pair": {
     "file": "pair/sleep.mp3",
     "text": "sleep. slept.",
-    "bytes": 11808,
+    "bytes": 11952,
     "ok": true
    },
    "inf": {
@@ -3249,7 +3249,7 @@
    "sent": {
     "file": "sent/sleep.mp3",
     "text": "Our kitten slept in a box last night.",
-    "bytes": 15840,
+    "bytes": 16128,
     "ok": true
    }
   },
@@ -3263,7 +3263,7 @@
    "inf": {
     "file": "inf/keep.mp3",
     "text": "keep",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -3275,7 +3275,7 @@
    "sent": {
     "file": "sent/keep.mp3",
     "text": "I kept my ticket after the show last Saturday.",
-    "bytes": 18288,
+    "bytes": 16560,
     "ok": true
    }
   },
@@ -3283,7 +3283,7 @@
    "pair": {
     "file": "pair/leave.mp3",
     "text": "leave. left.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -3301,7 +3301,7 @@
    "sent": {
     "file": "sent/leave.mp3",
     "text": "We left school at four yesterday.",
-    "bytes": 13392,
+    "bytes": 13536,
     "ok": true
    }
   },
@@ -3309,13 +3309,13 @@
    "pair": {
     "file": "pair/build.mp3",
     "text": "build. built.",
-    "bytes": 10080,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/build.mp3",
     "text": "build",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -3327,7 +3327,7 @@
    "sent": {
     "file": "sent/build.mp3",
     "text": "Last weekend we built a fort out of boxes.",
-    "bytes": 17424,
+    "bytes": 16704,
     "ok": true
    }
   },
@@ -3335,7 +3335,7 @@
    "pair": {
     "file": "pair/lose.mp3",
     "text": "lose. lost.",
-    "bytes": 11520,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -3361,7 +3361,7 @@
    "pair": {
     "file": "pair/spend.mp3",
     "text": "spend. spent.",
-    "bytes": 12096,
+    "bytes": 12240,
     "ok": true
    },
    "inf": {
@@ -3379,7 +3379,7 @@
    "sent": {
     "file": "sent/spend.mp3",
     "text": "Last Sunday we spent the whole day at the beach.",
-    "bytes": 17136,
+    "bytes": 16272,
     "ok": true
    }
   },
@@ -3387,7 +3387,7 @@
    "pair": {
     "file": "pair/lend.mp3",
     "text": "lend. lent.",
-    "bytes": 10368,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -3405,7 +3405,7 @@
    "sent": {
     "file": "sent/lend.mp3",
     "text": "Yesterday Mia lent me her umbrella.",
-    "bytes": 15120,
+    "bytes": 14400,
     "ok": true
    }
   },
@@ -3419,19 +3419,19 @@
    "inf": {
     "file": "inf/have.mp3",
     "text": "have",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/have.mp3",
     "text": "had",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/have.mp3",
     "text": "We had noodles for lunch yesterday.",
-    "bytes": 14112,
+    "bytes": 13536,
     "ok": true
    }
   },
@@ -3439,13 +3439,13 @@
    "pair": {
     "file": "pair/make.mp3",
     "text": "make. made.",
-    "bytes": 11232,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
     "file": "inf/make.mp3",
     "text": "make",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -3457,7 +3457,7 @@
    "sent": {
     "file": "sent/make.mp3",
     "text": "Last night I made a card for Dad.",
-    "bytes": 14544,
+    "bytes": 13536,
     "ok": true
    }
   },
@@ -3471,19 +3471,19 @@
    "inf": {
     "file": "inf/hear.mp3",
     "text": "hear",
-    "bytes": 4608,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/hear.mp3",
     "text": "heard",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/hear.mp3",
     "text": "We heard thunder an hour ago.",
-    "bytes": 12240,
+    "bytes": 12096,
     "ok": true
    }
   },
@@ -3497,19 +3497,19 @@
    "inf": {
     "file": "inf/say.mp3",
     "text": "say",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/say.mp3",
     "text": "said",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/say.mp3",
     "text": "My little sister said her first word last week.",
-    "bytes": 18864,
+    "bytes": 18432,
     "ok": true
    }
   },
@@ -3535,7 +3535,7 @@
    "sent": {
     "file": "sent/tell.mp3",
     "text": "Grandpa told us a story last night.",
-    "bytes": 15696,
+    "bytes": 15408,
     "ok": true
    }
   },
@@ -3543,7 +3543,7 @@
    "pair": {
     "file": "pair/sell.mp3",
     "text": "sell. sold.",
-    "bytes": 11088,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -3561,7 +3561,7 @@
    "sent": {
     "file": "sent/sell.mp3",
     "text": "We sold cookies at the school fair last month.",
-    "bytes": 17856,
+    "bytes": 17136,
     "ok": true
    }
   },
@@ -3569,13 +3569,13 @@
    "pair": {
     "file": "pair/pay.mp3",
     "text": "pay. paid.",
-    "bytes": 9504,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/pay.mp3",
     "text": "pay",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -3587,7 +3587,7 @@
    "sent": {
     "file": "sent/pay.mp3",
     "text": "Dad paid for our lunch yesterday.",
-    "bytes": 13392,
+    "bytes": 13248,
     "ok": true
    }
   },
@@ -3595,7 +3595,7 @@
    "pair": {
     "file": "pair/hold.mp3",
     "text": "hold. held.",
-    "bytes": 10656,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -3613,7 +3613,7 @@
    "sent": {
     "file": "sent/hold.mp3",
     "text": "I held my sister's hand at the dentist's office yesterday.",
-    "bytes": 20736,
+    "bytes": 20016,
     "ok": true
    }
   },
@@ -3639,7 +3639,7 @@
    "sent": {
     "file": "sent/feed.mp3",
     "text": "This morning I fed our fish.",
-    "bytes": 12384,
+    "bytes": 11808,
     "ok": true
    }
   },
@@ -3647,25 +3647,25 @@
    "pair": {
     "file": "pair/put.mp3",
     "text": "put. put.",
-    "bytes": 9792,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/put.mp3",
     "text": "put",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/put.mp3",
     "text": "put",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/put.mp3",
     "text": "I put my books on the shelf yesterday.",
-    "bytes": 15120,
+    "bytes": 14544,
     "ok": true
    }
   },
@@ -3679,19 +3679,19 @@
    "inf": {
     "file": "inf/read.mp3",
     "text": "read",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/read.mp3",
     "text": "read",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/read.mp3",
     "text": "Last night I read a book about whales.",
-    "bytes": 15264,
+    "bytes": 15120,
     "ok": true
    }
   },
@@ -3699,13 +3699,13 @@
    "pair": {
     "file": "pair/cut.mp3",
     "text": "cut. cut.",
-    "bytes": 9504,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/cut.mp3",
     "text": "cut",
-    "bytes": 5184,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -3717,7 +3717,7 @@
    "sent": {
     "file": "sent/cut.mp3",
     "text": "Yesterday I cut a star out of paper.",
-    "bytes": 15408,
+    "bytes": 14688,
     "ok": true
    }
   },
@@ -3737,13 +3737,13 @@
    "pt": {
     "file": "pt/hit.mp3",
     "text": "hit",
-    "bytes": 4608,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/hit.mp3",
     "text": "The ball hit the fence yesterday afternoon.",
-    "bytes": 16416,
+    "bytes": 15840,
     "ok": true
    }
   },
@@ -3751,7 +3751,7 @@
    "pair": {
     "file": "pair/hurt.mp3",
     "text": "hurt. hurt.",
-    "bytes": 9936,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -3769,7 +3769,7 @@
    "sent": {
     "file": "sent/hurt.mp3",
     "text": "I hurt my knee at soccer practice last Wednesday.",
-    "bytes": 18864,
+    "bytes": 17568,
     "ok": true
    }
   },
@@ -3789,13 +3789,13 @@
    "pt": {
     "file": "pt/let.mp3",
     "text": "let",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/let.mp3",
     "text": "Mom let me stay up late last Friday.",
-    "bytes": 15264,
+    "bytes": 14832,
     "ok": true
    }
   },
@@ -3803,7 +3803,7 @@
    "pair": {
     "file": "pair/set.mp3",
     "text": "set. set.",
-    "bytes": 10944,
+    "bytes": 11376,
     "ok": true
    },
    "inf": {
@@ -3821,7 +3821,7 @@
    "sent": {
     "file": "sent/set.mp3",
     "text": "I set the table for dinner last night.",
-    "bytes": 15408,
+    "bytes": 14976,
     "ok": true
    }
   },
@@ -3829,7 +3829,7 @@
    "pair": {
     "file": "pair/quit.mp3",
     "text": "quit. quit.",
-    "bytes": 10800,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -3847,7 +3847,7 @@
    "sent": {
     "file": "sent/quit.mp3",
     "text": "Last month Tom quit the chess club.",
-    "bytes": 14400,
+    "bytes": 13968,
     "ok": true
    }
   },
@@ -3855,7 +3855,7 @@
    "pair": {
     "file": "pair/take.mp3",
     "text": "take. took.",
-    "bytes": 9792,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -3867,13 +3867,13 @@
    "pt": {
     "file": "pt/take.mp3",
     "text": "took",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/take.mp3",
     "text": "We took photos at the zoo last weekend.",
-    "bytes": 15984,
+    "bytes": 14976,
     "ok": true
    }
   },
@@ -3881,7 +3881,7 @@
    "pair": {
     "file": "pair/shake.mp3",
     "text": "shake. shook.",
-    "bytes": 11088,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
@@ -3899,7 +3899,7 @@
    "sent": {
     "file": "sent/shake.mp3",
     "text": "This morning I shook the bottle before opening it.",
-    "bytes": 18288,
+    "bytes": 16560,
     "ok": true
    }
   },
@@ -3907,7 +3907,7 @@
    "pair": {
     "file": "pair/stand.mp3",
     "text": "stand. stood.",
-    "bytes": 12096,
+    "bytes": 11952,
     "ok": true
    },
    "inf": {
@@ -3925,7 +3925,7 @@
    "sent": {
     "file": "sent/stand.mp3",
     "text": "Yesterday we stood in line for the slide.",
-    "bytes": 16272,
+    "bytes": 15408,
     "ok": true
    }
   },
@@ -3933,7 +3933,7 @@
    "pair": {
     "file": "pair/understand.mp3",
     "text": "understand. understood.",
-    "bytes": 14112,
+    "bytes": 13968,
     "ok": true
    },
    "inf": {
@@ -3951,7 +3951,7 @@
    "sent": {
     "file": "sent/understand.mp3",
     "text": "I finally understood the math problem last night.",
-    "bytes": 19008,
+    "bytes": 18144,
     "ok": true
    }
   },
@@ -3971,13 +3971,13 @@
    "pt": {
     "file": "pt/dig.mp3",
     "text": "dug",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/dig.mp3",
     "text": "Our dog dug a hole in the yard this morning.",
-    "bytes": 16128,
+    "bytes": 16560,
     "ok": true
    }
   },
@@ -4003,7 +4003,7 @@
    "sent": {
     "file": "sent/stick.mp3",
     "text": "Yesterday I stuck a sticker on my notebook.",
-    "bytes": 17136,
+    "bytes": 15984,
     "ok": true
    }
   },
@@ -4029,7 +4029,7 @@
    "sent": {
     "file": "sent/hang.mp3",
     "text": "Dad hung a picture on the wall last Sunday.",
-    "bytes": 16704,
+    "bytes": 15408,
     "ok": true
    }
   },
@@ -4043,19 +4043,19 @@
    "inf": {
     "file": "inf/hide.mp3",
     "text": "hide",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/hide.mp3",
     "text": "hid",
-    "bytes": 3888,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/hide.mp3",
     "text": "Our cat hid under the bed during the storm last night.",
-    "bytes": 20016,
+    "bytes": 18288,
     "ok": true
    }
   },
@@ -4081,7 +4081,7 @@
    "sent": {
     "file": "sent/bite.mp3",
     "text": "A mosquito bit my arm yesterday evening.",
-    "bytes": 16848,
+    "bytes": 16704,
     "ok": true
    }
   },
@@ -4107,7 +4107,7 @@
    "sent": {
     "file": "sent/light.mp3",
     "text": "Mom lit the candles on my cake last night.",
-    "bytes": 17424,
+    "bytes": 16704,
     "ok": true
    }
   },
@@ -4115,25 +4115,25 @@
    "pair": {
     "file": "pair/be.mp3",
     "text": "be. was, were.",
-    "bytes": 11232,
+    "bytes": 11808,
     "ok": true
    },
    "inf": {
     "file": "inf/be.mp3",
     "text": "be",
-    "bytes": 4464,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/be.mp3",
     "text": "was",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/be.mp3",
     "text": "Yesterday I was very happy.",
-    "bytes": 13536,
+    "bytes": 12528,
     "ok": true
    }
   },
@@ -4147,7 +4147,7 @@
    "inf": {
     "file": "inf/go.mp3",
     "text": "go",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
@@ -4159,7 +4159,7 @@
    "sent": {
     "file": "sent/go.mp3",
     "text": "We went to the park last Sunday.",
-    "bytes": 12816,
+    "bytes": 12240,
     "ok": true
    }
   },
@@ -4167,25 +4167,25 @@
    "pair": {
     "file": "pair/eat.mp3",
     "text": "eat. ate.",
-    "bytes": 9072,
+    "bytes": 11232,
     "ok": true
    },
    "inf": {
     "file": "inf/eat.mp3",
     "text": "eat",
-    "bytes": 4896,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/eat.mp3",
     "text": "ate",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/eat.mp3",
     "text": "I ate a banana this morning.",
-    "bytes": 12096,
+    "bytes": 11664,
     "ok": true
    }
   },
@@ -4193,25 +4193,25 @@
    "pair": {
     "file": "pair/see.mp3",
     "text": "see. saw.",
-    "bytes": 8784,
+    "bytes": 11520,
     "ok": true
    },
    "inf": {
     "file": "inf/see.mp3",
     "text": "see",
-    "bytes": 4608,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/see.mp3",
     "text": "saw",
-    "bytes": 5040,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
     "file": "sent/see.mp3",
     "text": "Yesterday we saw a rainbow.",
-    "bytes": 12240,
+    "bytes": 11952,
     "ok": true
    }
   },
@@ -4225,13 +4225,13 @@
    "inf": {
     "file": "inf/do.mp3",
     "text": "do",
-    "bytes": 4176,
+    "bytes": 11232,
     "ok": true
    },
    "pt": {
     "file": "pt/do.mp3",
     "text": "did",
-    "bytes": 4752,
+    "bytes": 11232,
     "ok": true
    },
    "sent": {
@@ -4263,7 +4263,7 @@
    "sent": {
     "file": "sent/fall.mp3",
     "text": "A leaf fell into my soup yesterday.",
-    "bytes": 14832,
+    "bytes": 14688,
     "ok": true
    }
   },
@@ -4271,7 +4271,7 @@
    "pair": {
     "file": "pair/find.mp3",
     "text": "find. found.",
-    "bytes": 11232,
+    "bytes": 11520,
     "ok": true
    },
    "inf": {
@@ -4289,7 +4289,7 @@
    "sent": {
     "file": "sent/find.mp3",
     "text": "I found my missing sock an hour ago.",
-    "bytes": 14832,
+    "bytes": 14112,
     "ok": true
    }
   },
@@ -4297,7 +4297,7 @@
    "pair": {
     "file": "pair/sweep.mp3",
     "text": "sweep. swept.",
-    "bytes": 11808,
+    "bytes": 12096,
     "ok": true
    },
    "inf": {
@@ -4315,10 +4315,10 @@
    "sent": {
     "file": "sent/sweep.mp3",
     "text": "We swept the classroom floor yesterday afternoon.",
-    "bytes": 19152,
+    "bytes": 18144,
     "ok": true
    }
   }
  },
- "total_bytes": 7881264
+ "total_bytes": 8229888
 }
