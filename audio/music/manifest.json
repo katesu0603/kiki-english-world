@@ -1,0 +1,222 @@
+[
+  {
+    "n": 1,
+    "id": "cymbals",
+    "en": "cymbals",
+    "word_dur": 1.08,
+    "word_bytes": 17841,
+    "sent": "Tom plays the cymbals in the band.",
+    "sent_dur": 2.74,
+    "sent_bytes": 16416
+  },
+  {
+    "n": 2,
+    "id": "piano",
+    "en": "piano",
+    "word_dur": 1.01,
+    "word_bytes": 16689,
+    "sent": "Suzy plays the piano very well.",
+    "sent_dur": 3.1,
+    "sent_bytes": 18576
+  },
+  {
+    "n": 3,
+    "id": "chorus",
+    "en": "chorus",
+    "word_dur": 0.84,
+    "word_bytes": 14001,
+    "sent": "Let's sing a song with the chorus!",
+    "sent_dur": 2.62,
+    "sent_bytes": 15696
+  },
+  {
+    "n": 4,
+    "id": "tambourine",
+    "en": "tambourine",
+    "word_dur": 1.08,
+    "word_bytes": 17841,
+    "sent": "Amy shakes the tambourine to the beat.",
+    "sent_dur": 3.05,
+    "sent_bytes": 18288
+  },
+  {
+    "n": 5,
+    "id": "castanets",
+    "en": "castanets",
+    "word_dur": 1.1,
+    "word_bytes": 18225,
+    "sent": "Ken clicks the castanets in music class.",
+    "sent_dur": 3.43,
+    "sent_bytes": 20592
+  },
+  {
+    "n": 6,
+    "id": "accordion",
+    "en": "accordion",
+    "word_dur": 1.06,
+    "word_bytes": 17457,
+    "sent": "My grandpa plays the accordion.",
+    "sent_dur": 2.76,
+    "sent_bytes": 16560
+  },
+  {
+    "n": 7,
+    "id": "harmonica",
+    "en": "harmonica",
+    "word_dur": 1.06,
+    "word_bytes": 17457,
+    "sent": "Tom plays a happy tune on the harmonica.",
+    "sent_dur": 3.34,
+    "sent_bytes": 20016
+  },
+  {
+    "n": 8,
+    "id": "recorder",
+    "en": "recorder",
+    "word_dur": 0.98,
+    "word_bytes": 16305,
+    "sent": "We play the recorder in the music room.",
+    "sent_dur": 2.98,
+    "sent_bytes": 17856
+  },
+  {
+    "n": 9,
+    "id": "conductor",
+    "en": "conductor",
+    "word_dur": 1.03,
+    "word_bytes": 17073,
+    "sent": "The conductor waves a baton.",
+    "sent_dur": 2.47,
+    "sent_bytes": 14832
+  },
+  {
+    "n": 10,
+    "id": "snare",
+    "en": "snare drum",
+    "word_dur": 1.25,
+    "word_bytes": 20529,
+    "sent": "Amy plays the snare drum in the parade.",
+    "sent_dur": 3.05,
+    "sent_bytes": 18288
+  },
+  {
+    "n": 11,
+    "id": "bass",
+    "en": "bass drum",
+    "word_dur": 1.1,
+    "word_bytes": 18225,
+    "sent": "Ken hits the big bass drum.",
+    "sent_dur": 2.47,
+    "sent_bytes": 14832
+  },
+  {
+    "n": 12,
+    "id": "drums",
+    "en": "drums",
+    "word_dur": 0.91,
+    "word_bytes": 15153,
+    "sent": "Tom loves playing the drums.",
+    "sent_dur": 2.57,
+    "sent_bytes": 15408
+  },
+  {
+    "n": 13,
+    "id": "guitar",
+    "en": "guitar",
+    "word_dur": 0.94,
+    "word_bytes": 15537,
+    "sent": "Suzy plays the guitar very well.",
+    "sent_dur": 3.1,
+    "sent_bytes": 18576
+  },
+  {
+    "n": 14,
+    "id": "violin",
+    "en": "violin",
+    "word_dur": 1.06,
+    "word_bytes": 17457,
+    "sent": "Amy practices the violin every day.",
+    "sent_dur": 3.31,
+    "sent_bytes": 19872
+  },
+  {
+    "n": 15,
+    "id": "xylophone",
+    "en": "xylophone",
+    "word_dur": 1.25,
+    "word_bytes": 20529,
+    "sent": "Ken plays a song on the xylophone.",
+    "sent_dur": 2.83,
+    "sent_bytes": 16992
+  },
+  {
+    "n": 16,
+    "id": "maracas",
+    "en": "maracas",
+    "word_dur": 1.1,
+    "word_bytes": 18225,
+    "sent": "Let's shake the maracas together!",
+    "sent_dur": 2.71,
+    "sent_bytes": 16272
+  },
+  {
+    "n": 17,
+    "id": "horn",
+    "en": "French horn",
+    "word_dur": 1.13,
+    "word_bytes": 18609,
+    "sent": "Tom plays the French horn in the band.",
+    "sent_dur": 2.9,
+    "sent_bytes": 17424
+  },
+  {
+    "n": 18,
+    "id": "trombone",
+    "en": "trombone",
+    "word_dur": 1.08,
+    "word_bytes": 17841,
+    "sent": "The trombone makes a deep, loud sound.",
+    "sent_dur": 3.34,
+    "sent_bytes": 20016
+  },
+  {
+    "n": 19,
+    "id": "trumpet",
+    "en": "trumpet",
+    "word_dur": 0.82,
+    "word_bytes": 13617,
+    "sent": "Ken plays the trumpet at the concert.",
+    "sent_dur": 2.83,
+    "sent_bytes": 16992
+  },
+  {
+    "n": 20,
+    "id": "flute",
+    "en": "flute",
+    "word_dur": 0.6,
+    "word_bytes": 10161,
+    "sent": "Suzy plays the flute softly.",
+    "sent_dur": 2.69,
+    "sent_bytes": 16128
+  },
+  {
+    "n": 21,
+    "id": "clarinet",
+    "en": "clarinet",
+    "word_dur": 0.96,
+    "word_bytes": 15921,
+    "sent": "Amy plays the clarinet in music class.",
+    "sent_dur": 3.29,
+    "sent_bytes": 19728
+  },
+  {
+    "n": 22,
+    "id": "organ",
+    "en": "reed organ",
+    "word_dur": 1.1,
+    "word_bytes": 18225,
+    "sent": "My teacher plays the reed organ.",
+    "sent_dur": 2.76,
+    "sent_bytes": 16560
+  }
+]
